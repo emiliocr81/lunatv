@@ -1,7 +1,7 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
- "url": "https://github.com/emiliocr81/lunatv/releases/download/v1.6/lunatv.apk",
- "sha256": "5755a5c4291be59652adcae5fe094a5b35631cf4217e5e26764aa01233e99032",
- "notes": "Mejoras en los menús de canales."
+ "versionCode": 8,
+ "versionName": "1.7",
+ "url": "https://github.com/emiliocr81/lunatv/releases/download/v1.7/lunatv.apk",
+ "sha256": "ee67454287df1b79e4d6586aff7275c7455749ed8ca8f3cb9ba02a05414a1c02",
+ "notes": "Mejoras en los menús y en el reproductor."
 }
