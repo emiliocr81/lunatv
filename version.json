@@ -1,7 +1,7 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
- "url": "https://github.com/emiliocr81/lunatv/releases/download/v1.4/lunatv.apk",
- "sha256": "28bac1463961488bef638227be727d4f49ce5e7440316f4317e6e3545e0ab790",
- "notes": "Nuevo menú 24/7: reúne los canales 24/7 de la cuenta que guardaste en Mi lista."
+ "versionCode": 6,
+ "versionName": "1.5",
+ "url": "https://github.com/emiliocr81/lunatv/releases/download/v1.5/lunatv.apk",
+ "sha256": "5b6eba6228ddb9cf6d5745b017d857a5910713b727679b27fe0ec0c4c3686667",
+ "notes": "Mejoras internas y en las actualizaciones."
 }
