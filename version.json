@@ -1,7 +1,7 @@
 {
- "versionCode": 8,
- "versionName": "1.7",
- "url": "https://github.com/emiliocr81/lunatv/releases/download/v1.7/lunatv.apk",
- "sha256": "ee67454287df1b79e4d6586aff7275c7455749ed8ca8f3cb9ba02a05414a1c02",
- "notes": "Mejoras en los menús y en el reproductor."
+ "versionCode": 9,
+ "versionName": "1.8",
+ "url": "https://github.com/emiliocr81/lunatv/releases/download/v1.8/lunatv.apk",
+ "sha256": "01b86eeb85d95035582aaa4cd3a7867534898159fcca459449d3a791946822a0",
+ "notes": "Ícono nuevo de LunaTV."
 }
